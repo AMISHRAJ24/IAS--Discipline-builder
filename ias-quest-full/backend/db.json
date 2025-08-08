@@ -1,0 +1,29 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "You",
+      "xp": 0,
+      "disciplineXP": 0,
+      "streak": 0,
+      "lastActive": null,
+      "createdAt": "2025-08-08T00:00:00.000Z"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "t1",
+      "userId": "u1",
+      "title": "NCERT Polity \u2014 20 pages",
+      "duration": 40,
+      "difficulty": 2,
+      "done": false,
+      "createdAt": "2025-08-08T00:00:00.000Z"
+    }
+  ],
+  "events": [],
+  "leaderboard": [],
+  "settings": {
+    "streakFreezeTokens": 2
+  }
+}
